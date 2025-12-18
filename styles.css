@@ -1,0 +1,94 @@
+ body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+ 
+ }
+ 
+ .container {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 2rem;
+     align-items: flex-start;
+     width: 100%;
+
+ }
+
+ .img {
+     flex: 1 1 300px;
+     max-width: 100%;
+     height: 100vh;
+ }
+
+
+ .img img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     display: block
+ }
+
+
+
+ .form{
+    flex: 2 1 400px;
+    padding: 0.5rem;
+ }
+ .form-items{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 2rem;
+ }
+
+ fieldset{
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 200px;
+    padding: 2rem;
+    margin-bottom: 1rem;
+    min-width: 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 5px rgb(2, 2, 2);
+ }
+
+ input,label{
+    display: block;
+    width: 100%;
+    margin: 0.25rem 0;
+ }
+ input{
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 16px;
+    width: 95%;
+ border: none;
+    outline: none;
+    box-shadow: 2px 4px 8px rgba(29, 24, 24, 0.553);
+    transition: all 0.4s ease-in-out;
+ }
+
+
+ input:hover{
+    box-shadow: 0 3px 5px rgba(29, 24, 24, 0.912);
+    transform: scale(1.02);
+ }
+a{
+    text-decoration: none;
+    color: rgb(90, 145, 219);
+    font-weight: bold;
+}
+button{
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(29, 24, 24, 0.511);
+    transition: all 0.4s ease;
+    background: rgb(180, 147, 104);
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    background:rgb(161, 111, 45) ;
+    color: white;
+    
+}
+ 
